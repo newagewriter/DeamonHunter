@@ -1,8 +1,41 @@
-.vs
-Binaries
-DerivedDataCache
-Intermediate
-Saved
-DeamonHunter.sln
-.vsconfig
+# ===== Engine generated files =====
+Binaries/
+Intermediate/
+DerivedDataCache/
+Saved/
+Build/
 
+# ===== Plugins (genarated files) =====
+Plugins/**/Binaries/*
+Plugins/**/Intermediate/*
+
+# ===== IDE / OS files =====
+.vs/
+.vscode/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.ipch
+*.user
+*.DS_Store
+*.xcodeproj
+*.xcworkspace
+
+# ===== Temporary fiels and backups =====
+*.autosave
+*.log
+*.tmp
+*.swp
+*.lock
+*.generated.h
+*.generated.cpp
+
+# ===== Built data map files =====
+*_BuiltData.uasset
+
+# ===== Source Art (raw DCC files) =====
+SourceArt/**/*.png
+SourceArt/**/*.tga
